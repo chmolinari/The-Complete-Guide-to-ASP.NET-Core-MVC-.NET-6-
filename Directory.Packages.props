@@ -1,0 +1,27 @@
+<Project>
+    <PropertyGroup>
+        <!-- Enable central package management, https://learn.microsoft.com/en-us/nuget/consume-packages/Central-Package-Management -->
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    </PropertyGroup>
+    <ItemGroup Label="Entity Framework">
+        <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="6.0.36"/>
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="6.0.36"/>
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="6.0.36"/>
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="6.0.36"/>
+    </ItemGroup>
+    <ItemGroup Label="ASP.NET">
+        <PackageVersion Include="Microsoft.AspNetCore.Mvc.ViewFeatures" Version="2.2.0"/>
+        <PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="6.0.36"/>
+        <PackageVersion Include="Microsoft.Extensions.Identity.Stores" Version="6.0.36"/>
+        <PackageVersion Include="Microsoft.AspNetCore.Identity.UI" Version="6.0.36"/>
+        <PackageVersion Include="Microsoft.AspNetCore.Authentication.Facebook" Version="6.0.36"/>
+        <PackageVersion Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="6.0.36"/>
+    </ItemGroup>
+    <ItemGroup Label="Utilities">
+        <PackageVersion Include="MailKit" Version="3.4.3"/>
+        <PackageVersion Include="MimeKit" Version="3.4.3"/>
+        <PackageVersion Include="SendGrid" Version="9.28.1"/>
+        <PackageVersion Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="6.0.18"/>
+        <PackageVersion Include="Stripe.net" Version="41.3.0"/>
+    </ItemGroup>
+</Project>
