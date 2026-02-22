@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BulkyBook.Utility", "BulkyB
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Original", "Original", "{ADB222B1-2ED2-448D-AA72-8EC3CAB37506}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CM.BulkyBook.Web", "CM.BulkyBook.Web\CM.BulkyBook.Web.csproj", "{09D1D817-054E-427A-8568-F9C4A9CB7014}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -35,6 +37,10 @@ Global
 		{9E4BF9C9-7D38-4AB1-AACB-59F2BD2F16D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9E4BF9C9-7D38-4AB1-AACB-59F2BD2F16D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9E4BF9C9-7D38-4AB1-AACB-59F2BD2F16D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09D1D817-054E-427A-8568-F9C4A9CB7014}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09D1D817-054E-427A-8568-F9C4A9CB7014}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09D1D817-054E-427A-8568-F9C4A9CB7014}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09D1D817-054E-427A-8568-F9C4A9CB7014}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
