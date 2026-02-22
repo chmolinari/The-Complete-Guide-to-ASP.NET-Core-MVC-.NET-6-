@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BulkyBook.Models", "BulkyBo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BulkyBook.Utility", "BulkyBook.Utility\BulkyBook.Utility.csproj", "{9E4BF9C9-7D38-4AB1-AACB-59F2BD2F16D6}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Original", "Original", "{ADB222B1-2ED2-448D-AA72-8EC3CAB37506}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,5 +41,11 @@ Global
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {67149A86-5A92-48E2-BC9F-5430C784F35F}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7FEC7353-5FF4-417B-8CC2-54B0AB6DFF85} = {ADB222B1-2ED2-448D-AA72-8EC3CAB37506}
+		{870A5AA3-0F5F-4463-B3C4-E472EAA656D1} = {ADB222B1-2ED2-448D-AA72-8EC3CAB37506}
+		{9E4BF9C9-7D38-4AB1-AACB-59F2BD2F16D6} = {ADB222B1-2ED2-448D-AA72-8EC3CAB37506}
+		{D9C13C5C-E0A2-4097-959D-D192AD462570} = {ADB222B1-2ED2-448D-AA72-8EC3CAB37506}
 	EndGlobalSection
 EndGlobal
